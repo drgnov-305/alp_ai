@@ -1,0 +1,31 @@
+No,Tanaman,Bulan,Dataran,Suhu (°C),Curah Hujan (mm),Harga/kg (Rp),Tren,Benih/Varietas,Merk Benih,Rating Shopee,Kecocokan Benih,Produksi (kg/ha)
+1,Jagung,Oktober,Rendah,30,180,4400,"""Sulsel Sentra Jagung Nasional, Kementan dorong ekspor""",NA1 / NA2 (Varietas Lokal Sulsel),Produksi Lokal (Bantaeng/Soppeng),04/08/2025,Sangat Cocok,8-9
+2,Jagung,Februari,Rendah,29,150,4500,"""Permintaan pakan ternak di Sidrap meningkat tajam""",BISI-18,BISI International,04/09/2025,Cocok,7.5
+3,Padi,November,Rendah,28,250,7200,"""BMKG prediksi La Nina, Dungsing Pangan Sulsel siapkan benih tahan rendam""",Inpari 32,Pertani / Deptan,04/07/2025,Sangat Cocok,6.5
+4,Padi,Mei,Sedang,31,90,6800,"""Antisipasi El Nino, Dinas Pertanian Sulsel bagikan benih tahan kering""",Inpari 41 Tadah Hujan,Balitbangtan,04/06/2025,Cocok (Kering),5.8
+5,Cabai Rawit,Januari,Rendah,27,230,65000,"""Inflasi Sulsel tinggi akibat harga cabai, Gerakan Tanam Cabai digalakkan""",Dewata 43 F1,Panah Merah,04/09/2025,Sangat Cocok,10
+6,Cabai Besar,Maret,Tinggi,24,200,40000,"""Pasokan cabai dari Enrekang & Gowa mulai stabil jelang Lebaran""",Baja F1,Panah Merah,04/08/2025,Cocok,12
+7,Kakao,Sepanjang Tahun,Sedang/Tinggi,26,180,90000,"""Harga Kakao Global Meroket, Sulsel revitalisasi kebun tua""",MCC 02 (Klon 45),Puslitkoka,04/07/2025,Sangat Cocok,1.5
+8,Bawang Merah,April,Sedang,28,140,35000,"""Enrekang siap panen raya, distribusi ke Indonesia Timur lancar""",Bima Brebes,Lokal Enrekang,04/08/2025,Cocok,9
+9,Cabai Besar,Maret,Tinggi,22,250,45000,Sedang,Lado F1,Ewindo,04/07/2025,Cocok,850
+10,Kangkung,Januari,Rendah,29,230,5000,Rendah,Kangkung Bangkok,Benih Kita,04/06/2025,Cocok,1.600
+11,Kedelai,April,Rendah,29,160,12000,"""Pemerintah genjot substitusi impor kedelai, Luwu Timur jadi sentra""",Grobogan,Balitkabi,04/07/2025,Cocok,2.5
+12,Tomat,Juli,Tinggi,20,100,8000,"""Permintaan stabil dari hotel dan restoran di Makassar""",Permata,Cap Kapal Terbang,04/09/2025,Sangat Cocok,35
+13,Kopi Arabika,Sepanjang Tahun,Tinggi,18,150,150000,"""Ekspor kopi Toraja makin diminati pasar Eropa""",Typica,Lokal Toraja,04/08/2025,Sangat Cocok,0.8
+14,Ubi Kayu,September,Rendah,30,130,3500,"""Pengembangan bioetanol berbasis ubi kayu di Sulsel""",Manggu,Varietas Lokal,04/05/2025,Sangat Cocok,30
+15,Pisang (Kepok),Sepanjang Tahun,Rendah/Sedang,27,170,6000,"""Pemasok utama ke pasar Jawa, harga stabil""",Kepok Kuning,Bibit Kultur Jaringan,04/07/2025,Sangat Cocok,20
+16,Cengkeh,Sepanjang Tahun,Tinggi,23,200,120000,"""Harga dipengaruhi kebijakan cukai rokok""",Zanzibar,Lokal Bantaeng,04/06/2025,Cocok,1.2
+17,Mentimun,Juni,Sedang,26,110,7000,Sedang,Hercules,New Day Seed,04/08/2025,Cocok,25
+18,Kentang,Agustus,Tinggi,19,120,15000,"""Permintaan tinggi dari industri makanan ringan""",Granola,Benih Tani,04/09/2025,Sangat Cocok,28
+19,Bawang Putih,Mei,Tinggi,21,150,25000,"""Program swasembada bawang putih nasional""",Tawangmangu Baru,Benih Lokal Kementan,04/07/2025,Cocok,7
+20,Terong,Maret,Rendah,28,190,5500,Rendah,Ungu Panjang,Agritek,04/06/2025,Cocok,30
+21,Sorgum,Juli,Rendah,32,80,8000,"""Alternatif pangan saat musim kering, tahan kekeringan""",Bioguma 1,Balitbangtan,04/08/2025,Sangat Cocok,4
+22,Bayam,Januari,Rendah,27,250,4000,Rendah,Bayam Hijau,Bintang Asia,04/07/2025,Sangat Cocok,2.5
+23,Jeruk Nipis,Sepanjang Tahun,Sedang,25,180,10000,"""Kebutuhan rumah tangga dan industri minuman stabil""",Nambangan,Bibit Unggul,04/06/2025,Cocok,15
+24,Vanili,Sepanjang Tahun,Tinggi,22,220,500000,"""Komoditas ekspor premium, harga volatil""",Planifolia,Balittro,04/05/2025,Sangat Cocok,0.2
+25,Nanas,Agustus,Rendah,30,100,10000,"""Permintaan dari industri olahan buah""",Queen,Puslitbang Horti,04/07/2025,Cocok,60
+26,Lada (Merica),Sepanjang Tahun,Rendah/Sedang,29,180,75000,"""Harga internasional mulai pulih, petani mulai tanam ulang""",Malonan 1,Lokal Sulsel,04/08/2025,Cocok,1.8
+27,Tebu,Desember,Rendah,30,200,5000,"""Dukungan penuh pabrik gula di Bone/Takalar""",PS 862,PTPN,04/06/2025,Cocok,80
+28,Bunga Kol,November,Tinggi,20,240,18000,"""Cocok untuk daerah dingin seperti Malino""",Snowball,Know You Seed,04/09/2025,Sangat Cocok,22
+29,Mangga,Oktober,Rendah,31,150,20000,"""Panen raya di Bone, persediaan melimpah""",Harum Manis,Bibit Bersertifikat,04/07/2025,Cocok,40
+30,Semangka,Februari,Rendah,32,160,6000,"""Permintaan tinggi saat musim kemarau""",New Dragon,Tani Murni,04/08/2025,Sangat Cocok,45
